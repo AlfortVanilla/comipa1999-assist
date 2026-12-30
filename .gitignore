@@ -1,0 +1,17 @@
+# ゲームの著作物 — 絶対にコミットしないこと
+_SETUP.*
+*.pak
+*.PAK
+*.sav
+*.ani
+*.exe
+*.iso
+*.bin
+*.cue
+*.mdx
+
+# 配布用の zip、途中生成物
+*.zip
+*.lnk
+*.log
+*.作成中*/
